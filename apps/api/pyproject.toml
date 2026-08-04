@@ -1,0 +1,18 @@
+[project]
+name = "crm-saas-api"
+version = "0.1.0"
+description = "FastAPI backend for the CRM SaaS platform"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard-no-fastapi-cloud-cli]",
+]
+
+[dependency-groups]
+dev = [
+    "httpx",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

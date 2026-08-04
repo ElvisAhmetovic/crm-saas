@@ -1,0 +1,15 @@
+{
+  "name": "crm-saas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "web:dev": "npm --prefix apps/web run dev",
+    "web:lint": "npm --prefix apps/web run lint",
+    "web:build": "npm --prefix apps/web run build",
+    "api:dev": "cd apps/api && uv run fastapi dev app/main.py",
+    "api:test": "cd apps/api && uv run pytest",
+    "supabase:init": "npx supabase init",
+    "supabase:start": "npx supabase start",
+    "supabase:stop": "npx supabase stop"
+  }
+}
